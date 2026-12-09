@@ -5,12 +5,12 @@
     <a href="/LICENSE.md">
       <img src="https://img.shields.io/badge/license-MIT-blue.svg">
     </a>
-     <a href="https://github.com/instriq/security-gate/releases">
+     <a href="https://github.com/lesis-lat/security-gate/releases">
       <img src="https://img.shields.io/badge/version-0.1.0-blue.svg">
     </a>
-    <img src="https://github.com/instriq/perceptio/actions/workflows/linter.yml/badge.svg">
-    <img src="https://github.com/instriq/perceptio/actions/workflows/zarn.yml/badge.svg">
-    <img src="https://github.com/instriq/perceptio/actions/workflows/security-gate.yml/badge.svg">
+    <img src="https://github.com/lesis-lat/perceptio/actions/workflows/linter.yml/badge.svg">
+    <img src="https://github.com/lesis-lat/perceptio/actions/workflows/zarn.yml/badge.svg">
+    <img src="https://github.com/lesis-lat/perceptio/actions/workflows/security-gate.yml/badge.svg">
     <img src="https://img.shields.io/badge/coverage-93.3%25-brightgreen.svg">
   </p>
 </p>
